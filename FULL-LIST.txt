@@ -1,4 +1,4 @@
-YOUTUBE COMB FULL LIST — 354 records
+YOUTUBE COMB FULL LIST — 400 records
 YT-film-animation-storyboard | Film & Animation | Storyboard | replacement/simulator included
 YT-film-animation-animatic | Film & Animation | Animatic | replacement/simulator included
 YT-film-animation-character-design | Film & Animation | Character Design | replacement/simulator included
@@ -298,6 +298,52 @@ YT-edgy-audio-visualizer | Edgy Design & Programming | Edgy Design/Programming: 
 YT-edgy-live-coding | Edgy Design & Programming | Edgy Design/Programming: Live Coding | replacement/simulator included
 YT-edgy-shader-coding | Edgy Design & Programming | Edgy Design/Programming: Shader Coding | replacement/simulator included
 YT-edgy-procedural-art | Edgy Design & Programming | Edgy Design/Programming: Procedural Art | replacement/simulator included
+YT-vision-own-photo-organizer | Vision & Detective — legit own/public only | Vision/Detective (legit own/public): Own Photo Organizer | replacement/simulator included
+YT-vision-own-video-search | Vision & Detective — legit own/public only | Vision/Detective (legit own/public): Own Video Search | replacement/simulator included
+YT-vision-ocr-documents | Vision & Detective — legit own/public only | Vision/Detective (legit own/public): Ocr Documents | replacement/simulator included
+YT-vision-object-labeling-own-images | Vision & Detective — legit own/public only | Vision/Detective (legit own/public): Object Labeling Own Images | replacement/simulator included
+YT-vision-scene-description-own-images | Vision & Detective — legit own/public only | Vision/Detective (legit own/public): Scene Description Own Images | replacement/simulator included
+YT-vision-color-palette-extractor | Vision & Detective — legit own/public only | Vision/Detective (legit own/public): Color Palette Extractor | replacement/simulator included
+YT-vision-image-duplicate-finder | Vision & Detective — legit own/public only | Vision/Detective (legit own/public): Image Duplicate Finder | replacement/simulator included
+YT-vision-own-camera-diary | Vision & Detective — legit own/public only | Vision/Detective (legit own/public): Own Camera Diary | replacement/simulator included
+YT-vision-public-domain-image-atlas | Vision & Detective — legit own/public only | Vision/Detective (legit own/public): Public Domain Image Atlas | replacement/simulator included
+YT-vision-public-landmark-guide | Vision & Detective — legit own/public only | Vision/Detective (legit own/public): Public Landmark Guide | replacement/simulator included
+YT-vision-public-plant-id | Vision & Detective — legit own/public only | Vision/Detective (legit own/public): Public Plant Id | replacement/simulator included
+YT-vision-public-rock-id | Vision & Detective — legit own/public only | Vision/Detective (legit own/public): Public Rock Id | replacement/simulator included
+YT-vision-public-star-id | Vision & Detective — legit own/public only | Vision/Detective (legit own/public): Public Star Id | replacement/simulator included
+YT-vision-weather-scene-reader | Vision & Detective — legit own/public only | Vision/Detective (legit own/public): Weather Scene Reader | replacement/simulator included
+YT-vision-room-layout-estimator | Vision & Detective — legit own/public only | Vision/Detective (legit own/public): Room Layout Estimator | replacement/simulator included
+YT-vision-own-inventory-counter | Vision & Detective — legit own/public only | Vision/Detective (legit own/public): Own Inventory Counter | replacement/simulator included
+YT-vision-barcode-qr-reader | Vision & Detective — legit own/public only | Vision/Detective (legit own/public): Barcode Qr Reader | replacement/simulator included
+YT-vision-receipt-organizer-own | Vision & Detective — legit own/public only | Vision/Detective (legit own/public): Receipt Organizer Own | replacement/simulator included
+YT-vision-handwriting-ocr-own | Vision & Detective — legit own/public only | Vision/Detective (legit own/public): Handwriting Ocr Own | replacement/simulator included
+YT-vision-sign-reader-public | Vision & Detective — legit own/public only | Vision/Detective (legit own/public): Sign Reader Public | replacement/simulator included
+YT-vision-map-photo-aligner-public | Vision & Detective — legit own/public only | Vision/Detective (legit own/public): Map Photo Aligner Public | replacement/simulator included
+YT-vision-timeline-from-own-photos | Vision & Detective — legit own/public only | Vision/Detective (legit own/public): Timeline From Own Photos | replacement/simulator included
+YT-vision-evidence-organizer-own-files | Vision & Detective — legit own/public only | Vision/Detective (legit own/public): Evidence Organizer Own Files | replacement/simulator included
+YT-vision-public-record-crosscheck | Vision & Detective — legit own/public only | Vision/Detective (legit own/public): Public Record Crosscheck | replacement/simulator included
+YT-vision-source-trail-builder | Vision & Detective — legit own/public only | Vision/Detective (legit own/public): Source Trail Builder | replacement/simulator included
+YT-vision-claim-checker-public | Vision & Detective — legit own/public only | Vision/Detective (legit own/public): Claim Checker Public | replacement/simulator included
+YT-starship-starship-bridge-scene | Starship Scene System (simulator) | Starship Scene System: Starship Bridge Scene | replacement/simulator included
+YT-starship-starship-engineering-scene | Starship Scene System (simulator) | Starship Scene System: Starship Engineering Scene | replacement/simulator included
+YT-starship-starship-medical-scene | Starship Scene System (simulator) | Starship Scene System: Starship Medical Scene | replacement/simulator included
+YT-starship-starship-science-scene | Starship Scene System (simulator) | Starship Scene System: Starship Science Scene | replacement/simulator included
+YT-starship-starship-cargo-scene | Starship Scene System (simulator) | Starship Scene System: Starship Cargo Scene | replacement/simulator included
+YT-starship-starship-hangar-scene | Starship Scene System (simulator) | Starship Scene System: Starship Hangar Scene | replacement/simulator included
+YT-starship-starship-crew-quarters | Starship Scene System (simulator) | Starship Scene System: Starship Crew Quarters | replacement/simulator included
+YT-starship-starship-observation-deck | Starship Scene System (simulator) | Starship Scene System: Starship Observation Deck | replacement/simulator included
+YT-starship-starship-hydroponics | Starship Scene System (simulator) | Starship Scene System: Starship Hydroponics | replacement/simulator included
+YT-starship-starship-reactor-simulator | Starship Scene System (simulator) | Starship Scene System: Starship Reactor Simulator | replacement/simulator included
+YT-starship-starship-navigation-simulator | Starship Scene System (simulator) | Starship Scene System: Starship Navigation Simulator | replacement/simulator included
+YT-starship-starship-comms-simulator | Starship Scene System (simulator) | Starship Scene System: Starship Comms Simulator | replacement/simulator included
+YT-starship-starship-sensor-simulator | Starship Scene System (simulator) | Starship Scene System: Starship Sensor Simulator | replacement/simulator included
+YT-starship-starship-shield-simulator | Starship Scene System (simulator) | Starship Scene System: Starship Shield Simulator | replacement/simulator included
+YT-starship-starship-life-support-simulator | Starship Scene System (simulator) | Starship Scene System: Starship Life Support Simulator | replacement/simulator included
+YT-starship-starship-inventory-system | Starship Scene System (simulator) | Starship Scene System: Starship Inventory System | replacement/simulator included
+YT-starship-starship-crew-roles | Starship Scene System (simulator) | Starship Scene System: Starship Crew Roles | replacement/simulator included
+YT-starship-starship-mission-planner | Starship Scene System (simulator) | Starship Scene System: Starship Mission Planner | replacement/simulator included
+YT-starship-starship-colony-planner | Starship Scene System (simulator) | Starship Scene System: Starship Colony Planner | replacement/simulator included
+YT-starship-starship-away-team-planner | Starship Scene System (simulator) | Starship Scene System: Starship Away Team Planner | replacement/simulator included
 YT-inspired-topic-to-database | Inspired Additions | Inspired: Topic To Database | replacement/simulator included
 YT-inspired-topic-to-ai | Inspired Additions | Inspired: Topic To Ai | replacement/simulator included
 YT-inspired-topic-to-patent-speck | Inspired Additions | Inspired: Topic To Patent Speck | replacement/simulator included

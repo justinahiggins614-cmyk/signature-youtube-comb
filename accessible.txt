@@ -1,5 +1,5 @@
 YOUTUBE COMB — ACCESSIBLE
-354 records. 15 YouTube categories x 16 topics, semiconductor 26, inspired 56.
+400 records. 15 YouTube categories x 16 topics, semiconductor 26, inspired 56.
 Every item: database, AI, generator, calculator, patent/spec draft NOT FILED, lesson, normal+2.0+phone, replacement/simulator honestly labeled.
 Semiconductor: virtual fab simulator, CD=k1*wavelength/NA, yield Poisson. NOT a real fab.
 Master: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/
