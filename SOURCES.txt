@@ -1,0 +1,14 @@
+SOURCES — public research actually checked 2026-12-28 via web search (actual, not blocked)
+YouTube official 15 categories: Film & Animation, Autos & Vehicles, Music, Pets & Animals, Sports, Travel & Events, Gaming, People & Blogs, Comedy, Entertainment, News & Politics, Howto & Style, Education, Science & Technology, Nonprofits & Activism.
+- https://insidecreateurs.com/en/blog/tutorials/youtube-categories-2026-complete-list-which-to-choose
+- https://www.myfreshtools.com/blog/which-youtube-category-for-my-videos
+- https://trendreport.com/reports/engineering-and-electronics-youtube-trends-week-2026-12-07/ (STM32, 3D prints that sell, machine design, Arduino, amateur rocket)
+- https://hype.ad/blog/trending-topics/science-and-tech/november-2026 (product reviews, electronics, hardware, AI, gadgets, EV, software)
+- https://www.youtube.com/watch?v=rvpTcJ_g_2s (chip factory teaching model + free simulator, EUV exploding tin)
+- https://www.youtube.com/watch?v=nIEjzuLLrxw (virtual semiconductor fab tour, educational simulation disclaimer)
+- https://www.youtube.com/watch?v=Caph-iL4Uvo (top Arduino projects 2026)
+- https://shushantlakhyani.com/guides/100-best-youtube-channels-to-accelerate-your-learning
+- https://framitor.site/blog/best-science-youtube-channels
+ChatGPT: BLOCKED / not actually consulted in this run — no claim made.
+Honest scope: 'comb all of YouTube' cannot literally ingest every video; this wave combs all 15 official categories systematically (16 topics each = 240) + semiconductor deep set (26) + inspired additions (56) = 354 records. Daily/2h waves continue combing subtopics; remainder named in REPORT.
+No copied video content, transcripts, thumbnails or channel branding. Original Signature treatment only.

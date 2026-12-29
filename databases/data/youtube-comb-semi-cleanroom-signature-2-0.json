@@ -1,0 +1,30 @@
+{
+ "name": "Semiconductor: Cleanroom \u2014 2.0 Signature database",
+ "author": "Anonymous of Peace",
+ "free": true,
+ "updated": "2026-12-28",
+ "honest": "Semiconductor replacement/simulator: virtual fab stepper, lithography CD calculator (CD = k1 x wavelength / NA), wafer-yield Poisson model, layer stack explorer. Honest: teaching simulator on published model values; NOT a real fab, NOT chip fabrication, substrate not validated.",
+ "records": [
+  {
+   "id": "YT-semi-cleanroom",
+   "title": "Semiconductor: Cleanroom",
+   "category": "Science & Technology / Semiconductor",
+   "topic": "cleanroom",
+   "kind": "semiconductor",
+   "make": [
+    "database",
+    "AI assistant",
+    "independent generator",
+    "calculator",
+    "patent/spec draft (NOT FILED)",
+    "lesson",
+    "website normal+2.0+phone"
+   ],
+   "replacement": "Semiconductor replacement/simulator: virtual fab stepper, lithography CD calculator (CD = k1 x wavelength / NA), wafer-yield Poisson model, layer stack explorer. Honest: teaching simulator on published model values; NOT a real fab, NOT chip fabrication, substrate not validated.",
+   "status": "LIVE replacement/simulator + database + generator forms",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-youtube-comb/#YT-semi-cleanroom",
+   "source": "YouTube official 15 categories + public topic research 2026-12-28 (sources in SOURCES.txt); original Signature treatment, no copied video content",
+   "seed": "5623618685bf2eff"
+  }
+ ]
+}

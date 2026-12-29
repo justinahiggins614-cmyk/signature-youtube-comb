@@ -1,0 +1,30 @@
+{
+ "name": "Semiconductor: Lithography \u2014 normal public database",
+ "author": "Anonymous of Peace",
+ "free": true,
+ "updated": "2026-12-28",
+ "honest": "Semiconductor replacement/simulator: virtual fab stepper, lithography CD calculator (CD = k1 x wavelength / NA), wafer-yield Poisson model, layer stack explorer. Honest: teaching simulator on published model values; NOT a real fab, NOT chip fabrication, substrate not validated.",
+ "records": [
+  {
+   "id": "YT-semi-lithography",
+   "title": "Semiconductor: Lithography",
+   "category": "Science & Technology / Semiconductor",
+   "topic": "lithography",
+   "kind": "semiconductor",
+   "make": [
+    "database",
+    "AI assistant",
+    "independent generator",
+    "calculator",
+    "patent/spec draft (NOT FILED)",
+    "lesson",
+    "website normal+2.0+phone"
+   ],
+   "replacement": "Semiconductor replacement/simulator: virtual fab stepper, lithography CD calculator (CD = k1 x wavelength / NA), wafer-yield Poisson model, layer stack explorer. Honest: teaching simulator on published model values; NOT a real fab, NOT chip fabrication, substrate not validated.",
+   "status": "LIVE replacement/simulator + database + generator forms",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-youtube-comb/#YT-semi-lithography",
+   "source": "YouTube official 15 categories + public topic research 2026-12-28 (sources in SOURCES.txt); original Signature treatment, no copied video content",
+   "seed": "62e84e5dfb1656d0"
+  }
+ ]
+}

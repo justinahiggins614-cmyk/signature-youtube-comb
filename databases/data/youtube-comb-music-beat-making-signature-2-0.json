@@ -1,0 +1,30 @@
+{
+ "name": "Beat Making \u2014 2.0 Signature database",
+ "author": "Anonymous of Peace",
+ "free": true,
+ "updated": "2026-12-28",
+ "honest": "Working replacement/simulator for Beat Making: interactive model, step simulator, calculator, checklist and guided practice in browser. Honest label: SIMULATOR / REPLACEMENT \u2014 not the physical thing, not a fab, not a licensed professional, not filed patent.",
+ "records": [
+  {
+   "id": "YT-music-beat-making",
+   "title": "Beat Making",
+   "category": "Music",
+   "topic": "beat-making",
+   "kind": "youtube-topic",
+   "make": [
+    "database",
+    "AI assistant",
+    "independent generator",
+    "calculator",
+    "patent/spec draft (NOT FILED)",
+    "lesson",
+    "website normal+2.0+phone"
+   ],
+   "replacement": "Working replacement/simulator for Beat Making: interactive model, step simulator, calculator, checklist and guided practice in browser. Honest label: SIMULATOR / REPLACEMENT \u2014 not the physical thing, not a fab, not a licensed professional, not filed patent.",
+   "status": "LIVE replacement/simulator + database + generator forms",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-youtube-comb/#YT-music-beat-making",
+   "source": "YouTube official 15 categories + public topic research 2026-12-28 (sources in SOURCES.txt); original Signature treatment, no copied video content",
+   "seed": "a72a6f823b5fad58"
+  }
+ ]
+}
